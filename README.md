@@ -50,4 +50,4 @@ Wang JT#, Chen Y#, Shu GP#, Zhao MM#, Zheng A, Chang XY, Li GQ, Wang YB, Zhang Y
 
 Wang JT#, Han XL#, Zhao MM, Zhang HQ, Chen Y, Jiang QY and Zhang YM*. A fast method for breeding by design via G × E interactions detected in large-scale climatic, phenomic and genomic data. National Science Review 2026, 13(10), nwag095 (https://doi.org/10.1093/nsr/nwag095).
 
-Wang JT#, Zhao MM#, Han XL#, Chang XY, Ma XS, Jiang QY, Zhang YM*. Fast3VmrMLM enables statistically powerful and computationally efficient large-scale marker-pair epistasis GWAS in sizable populations. Plant Communications October 14, 2026, online, DOI: 10.1016/j.xplc.2026.102155.
+Wang JT#, Zhao MM#, Han XL#, Chang XY, Ma XS, Jiang QY, Zhang YM*. Fast3VmrMLM enables statistically powerful and computationally efficient large-scale marker-pair epistasis GWAS in sizable populations. Plant Communications 2026; 7(12): 102155.
